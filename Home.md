@@ -1,1 +1,1 @@
-Welcome to the accessibilityhandbook wiki!
+Welcome to the accessibility-handbook wiki!
